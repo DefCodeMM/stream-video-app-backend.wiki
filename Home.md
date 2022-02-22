@@ -12,9 +12,6 @@ Welcome to the stream-video-app-backend wiki!
 
 ## backend-06 - Authentication users
 > Videos based on:
-
 > Auth: https://www.youtube.com/watch?v=QlOdVxm5Zfs
-
 > Decorator @roles: https://www.youtube.com/watch?v=yZWcd77l9jk
-
 > How to use decorator? In controller, above function add @roles(Role.*) and @UseGuards(RolesGuard)
