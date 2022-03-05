@@ -15,3 +15,6 @@ Welcome to the stream-video-app-backend wiki!
 *  Auth: https://www.youtube.com/watch?v=QlOdVxm5Zfs
 *  Decorator @Roles: https://www.youtube.com/watch?v=yZWcd77l9jk
 *  How to use decorator? _In controller, above function add `@Roles(Role.*)` and `@UseGuards(RolesGuard)`_
+
+***
+# Kurwa jego mać: https://docs.google.com/document/d/1q6yAEOFQy6OTuIQQAceYy3PHrHJnHVIN__YtyP9GMk8/edit
